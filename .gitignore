@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sejarah SMK Islam 1 Kota Blitar</title>
+
+<style>
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    background:#f4f7fb;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg,#1e88e5,#1565c0);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:36px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    margin-top:-30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+h2{
+    color:#1565c0;
+    margin-top:30px;
+}
+
+p{
+    text-align:justify;
+}
+
+.highlight{
+    background:#e3f2fd;
+    padding:15px;
+    border-left:5px solid #1e88e5;
+    border-radius:6px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#777;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sejarah Berdirinya SMK Islam 1 Kota Blitar</h1>
+<p>Mengenal sejarah dan perkembangan sekolah kejuruan di Kota Blitar</p>
+</header>
+
+<div class="container">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/School_building_example.jpg" alt="Gedung Sekolah">
+
+<h2>Pendahuluan</h2>
+<p>
+Pendidikan memiliki peran penting dalam membentuk generasi muda yang
+berkualitas dan berakhlak baik. Salah satu sekolah kejuruan yang cukup
+dikenal di Kota Blitar adalah <b>SMK Islam 1 Kota Blitar</b>.
+Sekolah ini memiliki sejarah panjang dalam memberikan pendidikan
+kejuruan yang dipadukan dengan nilai-nilai keislaman.
+</p>
+
+<div class="highlight">
+Sekolah ini berdiri untuk memberikan pendidikan keterampilan sekaligus
+pendidikan agama kepada generasi muda di Blitar.
+</div>
+
+<h2>Awal Berdirinya Sekolah</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Classroom_example.jpg">
+
+<p>
+SMK Islam 1 Kota Blitar didirikan pada tanggal
+<b>2 Januari 1968</b> oleh <b>Lembaga Pendidikan Ma’arif NU Cabang Blitar</b>.
+Pada awal berdirinya, sekolah ini bernama
+<b>STM NU Blitar (Sekolah Teknologi Menengah Nahdlatul Ulama)</b>.
+</p>
+
+<p>
+Pendirian sekolah ini bertujuan untuk memberikan kesempatan kepada
+lulusan SMP agar dapat melanjutkan pendidikan ke jenjang kejuruan
+serta memperoleh keterampilan yang dapat digunakan di dunia kerja.
+</p>
+
+<h2>Perubahan Nama Sekolah</h2>
+
+<p>
+Pada sekitar tahun <b>1971</b>, nama STM NU Blitar berubah menjadi
+<b>STM Islam Blitar</b>. Perubahan ini terjadi karena kondisi
+pada masa tersebut yang tidak memungkinkan penggunaan nama organisasi
+tertentu dalam lembaga pendidikan.
+</p>
+
+<h2>Perpindahan Lokasi Sekolah</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/School_students_learning.jpg">
+
+<p>
+Awalnya sekolah ini berada di <b>Jalan Semeru No. 11 Blitar</b>.
+Namun karena keterbatasan tempat dan kebutuhan pengembangan sekolah,
+pada tahun <b>1979</b> sekolah ini dipindahkan ke
+<b>Jalan Musi No. 6 Blitar</b> yang menjadi lokasi sekolah hingga saat ini.
+</p>
+
+<h2>Perkembangan Menjadi SMK</h2>
+
+<p>
+Seiring perkembangan sistem pendidikan di Indonesia,
+STM Islam Blitar kemudian berubah menjadi
+<b>SMK Islam 1 Kota Blitar</b>.
+Sebagai sekolah menengah kejuruan, sekolah ini menyediakan berbagai
+program keahlian untuk mempersiapkan siswa agar siap bekerja di dunia
+industri maupun melanjutkan pendidikan ke jenjang yang lebih tinggi.
+</p>
+
+<h2>Kesimpulan</h2>
+
+<p>
+Sejak berdiri pada tahun 1968 hingga sekarang,
+SMK Islam 1 Kota Blitar terus berkembang dan berkomitmen
+mencetak generasi yang berilmu, terampil, dan berakhlak baik.
+Sekolah ini menjadi salah satu lembaga pendidikan yang berperan penting
+dalam mencerdaskan kehidupan bangsa.
+</p>
+
+</div>
+
+<footer>
+Artikel Pendidikan • Sejarah SMK Islam 1 Kota Blitar
+</footer>
+
+</body>
+</html>
